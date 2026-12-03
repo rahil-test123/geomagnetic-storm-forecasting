@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+desktop.ini
+
+*.csv
+*.npy
+*.pkl
+*.pth
