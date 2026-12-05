@@ -2,6 +2,8 @@
 
 **Time-series deep learning · LSTM vs physics-inspired LSTM · NASA OMNI**
 
+[![Verify historical inference demo](https://github.com/rahil-test123/geomagnetic-storm-forecasting/actions/workflows/demo.yml/badge.svg)](https://github.com/rahil-test123/geomagnetic-storm-forecasting/actions/workflows/demo.yml)
+
 Academic project by **Rahil Msouhli**, Master Data Science & Big Data, Faculté des Sciences Ben M'Sik, Université Hassan II.
 
 **My contribution:** data collection, preprocessing, implementation of both models, evaluation and the original local interface. This repository focuses on the research pipeline and the verified historical inference demo.

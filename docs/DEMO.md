@@ -57,4 +57,4 @@ The historical training protocol is unchanged. Its non-causal interpolation, nor
 
 ## Tested environment
 
-Python 3.13.5 on Windows, PyTorch 2.12.0+cpu, NumPy 2.3.2 and Matplotlib 3.10.7. `requirements-demo.txt` pins the directly used packages, rather than the entire transitive dependency graph. The repository also defines an Ubuntu GitHub Actions check; consult its actual run status before claiming success on that platform.
+Python 3.13.5 on Windows, PyTorch 2.12.0+cpu, NumPy 2.3.2 and Matplotlib 3.10.7. `requirements-demo.txt` pins the directly used packages, rather than the entire transitive dependency graph. The five tests and complete demo command also passed on Ubuntu with Python 3.13 in [this GitHub Actions run](https://github.com/rahil-test123/geomagnetic-storm-forecasting/actions/runs/47570546339).
