@@ -4,6 +4,8 @@
 
 Academic project by **Rahil Msouhli**, Master Data Science & Big Data, Faculté des Sciences Ben M'Sik, Université Hassan II.
 
+**My contribution:** data collection, preprocessing, implementation of both models, evaluation and the original local interface. This repository focuses on the research pipeline and the verified historical inference demo.
+
 ## The problem
 
 Forecast the next hourly Dst index from a 24-hour window of solar-wind observations. The project compares a standard LSTM with a regularized variant inspired by the Burton equation, from data collection through evaluation.
@@ -16,7 +18,28 @@ Forecast the next hourly Dst index from a 24-hour window of solar-wind observati
 | MAE (nT) | 6.88 | **6.65** |
 | Correlation | 0.787 | **0.812** |
 
-These are saved experimental results, rounded from [`resultats_baseline.json`](resultats_baseline.json) and [`resultats_pinn.json`](resultats_pinn.json). Training was not rerun for this portfolio release; results depend on the protocol and random initialization.
+These results are rounded from [`resultats_baseline.json`](resultats_baseline.json) and [`resultats_pinn.json`](resultats_pinn.json). **Inference was independently rerun on all 56,514 original test examples on 5 December 2026:** the reported scores were reproduced within 0.000001 nT. See [`validation/full_test_metrics.json`](validation/full_test_metrics.json). This verifies the saved checkpoints and evaluation, not the scientific validity of every training assumption. Training was not rerun.
+
+## Try the trained models in one minute
+
+The repository includes the original small model checkpoints, JSON scaling coefficients and a real 192-hour NASA OMNI excerpt. No API key, pickle file, full dataset or training run is needed for this inference demo. Dependency installation time depends on your connection; the demo itself takes only a few seconds on the tested machine.
+
+```bash
+git clone https://github.com/rahil-test123/geomagnetic-storm-forecasting.git
+cd geomagnetic-storm-forecasting
+python -m venv .venv
+# Activate: Windows .venv\Scripts\activate | macOS/Linux source .venv/bin/activate
+python -m pip install -r requirements-demo.txt
+python demo.py
+```
+
+Open `outputs/demo/report.html` in your browser. It is a standalone report with a plot, recalculated sample metrics and methodology notes. The command also exports `predictions.csv`, `metrics.json` and `predictions.png`.
+
+![Verified inference on a selected historical storm](demo/preview.png)
+
+The sample covers **19–27 April 2023** and contains 24 context hours followed by 168 hourly targets. It is deliberately selected around the lowest Dst in the original test split, so its scores describe an intense event and differ from the full-test metrics above. The demo performs historical replay, not live operational forecasting.
+
+See [the demo guide](docs/DEMO.md) for validation, architecture and reproducibility details. The automated [inference checks](.github/workflows/demo.yml) run the actual saved models.
 
 ![Comparison of predictions and observations](comparaison_modeles.png)
 
@@ -51,7 +74,7 @@ Run the notebooks **from the repository root in order**:
 | [04_pinn_lstm](04_pinn_lstm.ipynb) | Regularized experiment and comparison |
 | [05_evaluation](05_evaluation.ipynb) | Final evaluation and storm case study |
 
-CSV files, sequence arrays, scalers and model weights are regenerated locally and excluded from Git. The notebooks retain their original recorded outputs.
+Full CSV files, sequence arrays and pickle scalers are regenerated locally and excluded from Git. Only the small original checkpoints under `artifacts/` and the selected historical JSON sample are included for the demo. The notebooks retain their original recorded outputs.
 
 ## Methodology and next steps
 

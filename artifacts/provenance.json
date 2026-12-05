@@ -1,0 +1,12 @@
+{
+  "source": "Existing local academic project; original checkpoints copied unchanged",
+  "weights": {
+    "lstm_baseline.pth": "543d31cec9cdadcb1861d6cfc14b1c28ae4f516562f62b8977c522a3b1b1bcdb",
+    "pinn_lstm.pth": "4e019fd5e8a97111be7e45eb08964ae98e6e89877face51cc5821e8be5574e36"
+  },
+  "scaling": "Exact MinMaxScaler coefficients exported to JSON; no pickle is needed by the demo",
+  "sample_rows": 192,
+  "sample_start_utc": "2023-04-19T17:00:00Z",
+  "sample_end_utc": "2023-04-27T16:00:00Z",
+  "scientific_scope": "Historical inference only. Original training protocol and recorded metrics are preserved."
+}

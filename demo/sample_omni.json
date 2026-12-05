@@ -1,0 +1,1546 @@
+{
+  "source": "NASA OMNI, cleaned hourly data from the original academic project",
+  "selection": "192 consecutive hours around the minimum Dst in the original test split; 24 context hours and 168 targets. Event-focused, not a representative random sample.",
+  "original_row_count": 376920,
+  "original_test_start_row": 320382,
+  "sample_start_row": 370769,
+  "context_hours": 24,
+  "records": [
+    {
+      "Date": "2023-04-19T17:00:00Z",
+      "Bz": 1.3,
+      "Densite": 5.7,
+      "Vitesse": 455.0,
+      "Pression": 2.13,
+      "Dst": -25
+    },
+    {
+      "Date": "2023-04-19T18:00:00Z",
+      "Bz": 1.7,
+      "Densite": 2.3,
+      "Vitesse": 461.0,
+      "Pression": 0.95,
+      "Dst": -26
+    },
+    {
+      "Date": "2023-04-19T19:00:00Z",
+      "Bz": 2.9,
+      "Densite": 2.5,
+      "Vitesse": 459.0,
+      "Pression": 1.02,
+      "Dst": -22
+    },
+    {
+      "Date": "2023-04-19T20:00:00Z",
+      "Bz": 2.7,
+      "Densite": 2.9,
+      "Vitesse": 454.0,
+      "Pression": 1.11,
+      "Dst": -18
+    },
+    {
+      "Date": "2023-04-19T21:00:00Z",
+      "Bz": 2.5,
+      "Densite": 3.8,
+      "Vitesse": 448.0,
+      "Pression": 1.4,
+      "Dst": -15
+    },
+    {
+      "Date": "2023-04-19T22:00:00Z",
+      "Bz": 3.6,
+      "Densite": 4.9,
+      "Vitesse": 440.0,
+      "Pression": 1.75,
+      "Dst": -12
+    },
+    {
+      "Date": "2023-04-19T23:00:00Z",
+      "Bz": 3.4,
+      "Densite": 4.7,
+      "Vitesse": 436.0,
+      "Pression": 1.67,
+      "Dst": -10
+    },
+    {
+      "Date": "2023-04-20T00:00:00Z",
+      "Bz": 5.5,
+      "Densite": 4.9,
+      "Vitesse": 434.0,
+      "Pression": 1.78,
+      "Dst": -9
+    },
+    {
+      "Date": "2023-04-20T01:00:00Z",
+      "Bz": 6.3,
+      "Densite": 5.9,
+      "Vitesse": 424.0,
+      "Pression": 2.22,
+      "Dst": -6
+    },
+    {
+      "Date": "2023-04-20T02:00:00Z",
+      "Bz": 6.8,
+      "Densite": 6.5,
+      "Vitesse": 420.0,
+      "Pression": 2.54,
+      "Dst": -3
+    },
+    {
+      "Date": "2023-04-20T03:00:00Z",
+      "Bz": 8.7,
+      "Densite": 5.7,
+      "Vitesse": 424.0,
+      "Pression": 2.28,
+      "Dst": -5
+    },
+    {
+      "Date": "2023-04-20T04:00:00Z",
+      "Bz": 9.4,
+      "Densite": 5.0,
+      "Vitesse": 426.0,
+      "Pression": 1.98,
+      "Dst": -6
+    },
+    {
+      "Date": "2023-04-20T05:00:00Z",
+      "Bz": 9.2,
+      "Densite": 5.8,
+      "Vitesse": 424.0,
+      "Pression": 2.19,
+      "Dst": -4
+    },
+    {
+      "Date": "2023-04-20T06:00:00Z",
+      "Bz": 9.5,
+      "Densite": 4.0,
+      "Vitesse": 416.0,
+      "Pression": 1.61,
+      "Dst": -5
+    },
+    {
+      "Date": "2023-04-20T07:00:00Z",
+      "Bz": 9.4,
+      "Densite": 6.7,
+      "Vitesse": 417.0,
+      "Pression": 2.49,
+      "Dst": 1
+    },
+    {
+      "Date": "2023-04-20T08:00:00Z",
+      "Bz": 8.5,
+      "Densite": 6.9,
+      "Vitesse": 405.0,
+      "Pression": 2.42,
+      "Dst": -2
+    },
+    {
+      "Date": "2023-04-20T09:00:00Z",
+      "Bz": 8.9,
+      "Densite": 6.1,
+      "Vitesse": 402.0,
+      "Pression": 2.13,
+      "Dst": 0
+    },
+    {
+      "Date": "2023-04-20T10:00:00Z",
+      "Bz": 8.8,
+      "Densite": 5.4,
+      "Vitesse": 403.0,
+      "Pression": 1.78,
+      "Dst": 0
+    },
+    {
+      "Date": "2023-04-20T11:00:00Z",
+      "Bz": 8.7,
+      "Densite": 5.7,
+      "Vitesse": 399.0,
+      "Pression": 1.87,
+      "Dst": -1
+    },
+    {
+      "Date": "2023-04-20T12:00:00Z",
+      "Bz": 8.3,
+      "Densite": 5.5,
+      "Vitesse": 398.0,
+      "Pression": 1.81,
+      "Dst": -3
+    },
+    {
+      "Date": "2023-04-20T13:00:00Z",
+      "Bz": 8.5,
+      "Densite": 5.2,
+      "Vitesse": 400.0,
+      "Pression": 1.67,
+      "Dst": -2
+    },
+    {
+      "Date": "2023-04-20T14:00:00Z",
+      "Bz": 7.2,
+      "Densite": 6.1,
+      "Vitesse": 393.0,
+      "Pression": 1.98,
+      "Dst": -2
+    },
+    {
+      "Date": "2023-04-20T15:00:00Z",
+      "Bz": 6.7,
+      "Densite": 6.6,
+      "Vitesse": 386.0,
+      "Pression": 2.07,
+      "Dst": -1
+    },
+    {
+      "Date": "2023-04-20T16:00:00Z",
+      "Bz": 6.4,
+      "Densite": 4.1,
+      "Vitesse": 381.0,
+      "Pression": 1.23,
+      "Dst": -2
+    },
+    {
+      "Date": "2023-04-20T17:00:00Z",
+      "Bz": 5.9,
+      "Densite": 2.5,
+      "Vitesse": 381.0,
+      "Pression": 0.8,
+      "Dst": -5
+    },
+    {
+      "Date": "2023-04-20T18:00:00Z",
+      "Bz": 5.4,
+      "Densite": 2.4,
+      "Vitesse": 380.0,
+      "Pression": 0.74,
+      "Dst": -5
+    },
+    {
+      "Date": "2023-04-20T19:00:00Z",
+      "Bz": 4.6,
+      "Densite": 1.7,
+      "Vitesse": 381.0,
+      "Pression": 0.54,
+      "Dst": -7
+    },
+    {
+      "Date": "2023-04-20T20:00:00Z",
+      "Bz": 3.5,
+      "Densite": 2.0,
+      "Vitesse": 384.0,
+      "Pression": 0.64,
+      "Dst": -8
+    },
+    {
+      "Date": "2023-04-20T21:00:00Z",
+      "Bz": 2.1,
+      "Densite": 2.5,
+      "Vitesse": 385.0,
+      "Pression": 0.79,
+      "Dst": -7
+    },
+    {
+      "Date": "2023-04-20T22:00:00Z",
+      "Bz": 1.7,
+      "Densite": 3.2,
+      "Vitesse": 384.0,
+      "Pression": 0.9,
+      "Dst": -5
+    },
+    {
+      "Date": "2023-04-20T23:00:00Z",
+      "Bz": 2.9,
+      "Densite": 2.0,
+      "Vitesse": 377.0,
+      "Pression": 0.55,
+      "Dst": -6
+    },
+    {
+      "Date": "2023-04-21T00:00:00Z",
+      "Bz": 2.1,
+      "Densite": 1.6,
+      "Vitesse": 373.0,
+      "Pression": 0.44,
+      "Dst": -6
+    },
+    {
+      "Date": "2023-04-21T01:00:00Z",
+      "Bz": 1.7,
+      "Densite": 2.2,
+      "Vitesse": 372.0,
+      "Pression": 0.57,
+      "Dst": -3
+    },
+    {
+      "Date": "2023-04-21T02:00:00Z",
+      "Bz": -0.8,
+      "Densite": 3.8,
+      "Vitesse": 377.0,
+      "Pression": 1.01,
+      "Dst": 5
+    },
+    {
+      "Date": "2023-04-21T03:00:00Z",
+      "Bz": 2.6,
+      "Densite": 2.9,
+      "Vitesse": 374.0,
+      "Pression": 0.73,
+      "Dst": 0
+    },
+    {
+      "Date": "2023-04-21T04:00:00Z",
+      "Bz": 3.1,
+      "Densite": 3.4,
+      "Vitesse": 376.0,
+      "Pression": 0.86,
+      "Dst": -1
+    },
+    {
+      "Date": "2023-04-21T05:00:00Z",
+      "Bz": 2.5,
+      "Densite": 4.6,
+      "Vitesse": 380.0,
+      "Pression": 1.18,
+      "Dst": -1
+    },
+    {
+      "Date": "2023-04-21T06:00:00Z",
+      "Bz": -0.9,
+      "Densite": 5.8,
+      "Vitesse": 379.0,
+      "Pression": 1.48,
+      "Dst": 2
+    },
+    {
+      "Date": "2023-04-21T07:00:00Z",
+      "Bz": -2.3,
+      "Densite": 6.3,
+      "Vitesse": 378.0,
+      "Pression": 1.61,
+      "Dst": 2
+    },
+    {
+      "Date": "2023-04-21T08:00:00Z",
+      "Bz": -3.3,
+      "Densite": 6.4,
+      "Vitesse": 375.0,
+      "Pression": 1.62,
+      "Dst": -3
+    },
+    {
+      "Date": "2023-04-21T09:00:00Z",
+      "Bz": -0.8,
+      "Densite": 6.9,
+      "Vitesse": 376.0,
+      "Pression": 1.76,
+      "Dst": -7
+    },
+    {
+      "Date": "2023-04-21T10:00:00Z",
+      "Bz": -0.7,
+      "Densite": 6.2,
+      "Vitesse": 376.0,
+      "Pression": 1.62,
+      "Dst": -8
+    },
+    {
+      "Date": "2023-04-21T11:00:00Z",
+      "Bz": 4.1,
+      "Densite": 6.4,
+      "Vitesse": 383.0,
+      "Pression": 1.75,
+      "Dst": -5
+    },
+    {
+      "Date": "2023-04-21T12:00:00Z",
+      "Bz": 2.2,
+      "Densite": 8.1,
+      "Vitesse": 391.0,
+      "Pression": 2.28,
+      "Dst": -1
+    },
+    {
+      "Date": "2023-04-21T13:00:00Z",
+      "Bz": 1.4,
+      "Densite": 7.9,
+      "Vitesse": 384.0,
+      "Pression": 2.14,
+      "Dst": 0
+    },
+    {
+      "Date": "2023-04-21T14:00:00Z",
+      "Bz": -0.6,
+      "Densite": 7.8,
+      "Vitesse": 379.0,
+      "Pression": 2.05,
+      "Dst": -1
+    },
+    {
+      "Date": "2023-04-21T15:00:00Z",
+      "Bz": -5.1,
+      "Densite": 6.1,
+      "Vitesse": 382.0,
+      "Pression": 1.62,
+      "Dst": -6
+    },
+    {
+      "Date": "2023-04-21T16:00:00Z",
+      "Bz": -5.5,
+      "Densite": 5.7,
+      "Vitesse": 384.0,
+      "Pression": 1.54,
+      "Dst": -11
+    },
+    {
+      "Date": "2023-04-21T17:00:00Z",
+      "Bz": -4.3,
+      "Densite": 5.7,
+      "Vitesse": 369.0,
+      "Pression": 1.44,
+      "Dst": -17
+    },
+    {
+      "Date": "2023-04-21T18:00:00Z",
+      "Bz": -4.5,
+      "Densite": 5.9,
+      "Vitesse": 392.0,
+      "Pression": 1.65,
+      "Dst": -17
+    },
+    {
+      "Date": "2023-04-21T19:00:00Z",
+      "Bz": -5.5,
+      "Densite": 5.6,
+      "Vitesse": 398.0,
+      "Pression": 1.62,
+      "Dst": -16
+    },
+    {
+      "Date": "2023-04-21T20:00:00Z",
+      "Bz": -5.7,
+      "Densite": 5.7,
+      "Vitesse": 387.0,
+      "Pression": 1.57,
+      "Dst": -20
+    },
+    {
+      "Date": "2023-04-21T21:00:00Z",
+      "Bz": -6.0,
+      "Densite": 5.2,
+      "Vitesse": 376.0,
+      "Pression": 1.35,
+      "Dst": -29
+    },
+    {
+      "Date": "2023-04-21T22:00:00Z",
+      "Bz": -4.4,
+      "Densite": 5.2,
+      "Vitesse": 376.0,
+      "Pression": 1.37,
+      "Dst": -29
+    },
+    {
+      "Date": "2023-04-21T23:00:00Z",
+      "Bz": -4.0,
+      "Densite": 5.5,
+      "Vitesse": 376.0,
+      "Pression": 1.44,
+      "Dst": -27
+    },
+    {
+      "Date": "2023-04-22T00:00:00Z",
+      "Bz": -3.2,
+      "Densite": 4.5,
+      "Vitesse": 345.0,
+      "Pression": 1.02,
+      "Dst": -29
+    },
+    {
+      "Date": "2023-04-22T01:00:00Z",
+      "Bz": -2.8,
+      "Densite": 4.9,
+      "Vitesse": 356.0,
+      "Pression": 1.16,
+      "Dst": -29
+    },
+    {
+      "Date": "2023-04-22T02:00:00Z",
+      "Bz": -1.5,
+      "Densite": 4.5,
+      "Vitesse": 359.0,
+      "Pression": 1.07,
+      "Dst": -22
+    },
+    {
+      "Date": "2023-04-22T03:00:00Z",
+      "Bz": -1.2,
+      "Densite": 4.0,
+      "Vitesse": 363.0,
+      "Pression": 0.99,
+      "Dst": -19
+    },
+    {
+      "Date": "2023-04-22T04:00:00Z",
+      "Bz": -2.4,
+      "Densite": 4.1,
+      "Vitesse": 359.0,
+      "Pression": 0.99,
+      "Dst": -19
+    },
+    {
+      "Date": "2023-04-22T05:00:00Z",
+      "Bz": -0.4,
+      "Densite": 4.1,
+      "Vitesse": 367.0,
+      "Pression": 1.0,
+      "Dst": -21
+    },
+    {
+      "Date": "2023-04-22T06:00:00Z",
+      "Bz": -0.2,
+      "Densite": 3.4,
+      "Vitesse": 370.0,
+      "Pression": 0.85,
+      "Dst": -15
+    },
+    {
+      "Date": "2023-04-22T07:00:00Z",
+      "Bz": 0.1,
+      "Densite": 2.8,
+      "Vitesse": 360.0,
+      "Pression": 0.66,
+      "Dst": -9
+    },
+    {
+      "Date": "2023-04-22T08:00:00Z",
+      "Bz": 2.8,
+      "Densite": 3.3,
+      "Vitesse": 366.0,
+      "Pression": 0.77,
+      "Dst": -10
+    },
+    {
+      "Date": "2023-04-22T09:00:00Z",
+      "Bz": 1.1,
+      "Densite": 3.1,
+      "Vitesse": 357.0,
+      "Pression": 0.73,
+      "Dst": -9
+    },
+    {
+      "Date": "2023-04-22T10:00:00Z",
+      "Bz": -0.0,
+      "Densite": 2.9,
+      "Vitesse": 351.0,
+      "Pression": 0.71,
+      "Dst": -9
+    },
+    {
+      "Date": "2023-04-22T11:00:00Z",
+      "Bz": 0.8,
+      "Densite": 3.0,
+      "Vitesse": 356.0,
+      "Pression": 0.71,
+      "Dst": -8
+    },
+    {
+      "Date": "2023-04-22T12:00:00Z",
+      "Bz": 1.3,
+      "Densite": 3.2,
+      "Vitesse": 358.0,
+      "Pression": 0.82,
+      "Dst": -8
+    },
+    {
+      "Date": "2023-04-22T13:00:00Z",
+      "Bz": 1.1,
+      "Densite": 3.4,
+      "Vitesse": 352.0,
+      "Pression": 0.76,
+      "Dst": -6
+    },
+    {
+      "Date": "2023-04-22T14:00:00Z",
+      "Bz": 0.6,
+      "Densite": 3.4,
+      "Vitesse": 354.0,
+      "Pression": 0.79,
+      "Dst": -6
+    },
+    {
+      "Date": "2023-04-22T15:00:00Z",
+      "Bz": 0.0,
+      "Densite": 3.5,
+      "Vitesse": 356.0,
+      "Pression": 0.8,
+      "Dst": -8
+    },
+    {
+      "Date": "2023-04-22T16:00:00Z",
+      "Bz": -1.7,
+      "Densite": 3.8,
+      "Vitesse": 349.0,
+      "Pression": 0.84,
+      "Dst": -8
+    },
+    {
+      "Date": "2023-04-22T17:00:00Z",
+      "Bz": -3.3,
+      "Densite": 3.9,
+      "Vitesse": 360.0,
+      "Pression": 0.92,
+      "Dst": -9
+    },
+    {
+      "Date": "2023-04-22T18:00:00Z",
+      "Bz": -3.4,
+      "Densite": 3.9,
+      "Vitesse": 359.0,
+      "Pression": 0.92,
+      "Dst": -11
+    },
+    {
+      "Date": "2023-04-22T19:00:00Z",
+      "Bz": -3.3,
+      "Densite": 3.7,
+      "Vitesse": 361.0,
+      "Pression": 0.88,
+      "Dst": -12
+    },
+    {
+      "Date": "2023-04-22T20:00:00Z",
+      "Bz": 0.2,
+      "Densite": 3.2,
+      "Vitesse": 333.0,
+      "Pression": 0.66,
+      "Dst": -15
+    },
+    {
+      "Date": "2023-04-22T21:00:00Z",
+      "Bz": -1.4,
+      "Densite": 3.5,
+      "Vitesse": 348.0,
+      "Pression": 0.78,
+      "Dst": -11
+    },
+    {
+      "Date": "2023-04-22T22:00:00Z",
+      "Bz": -3.2,
+      "Densite": 3.7,
+      "Vitesse": 373.0,
+      "Pression": 0.97,
+      "Dst": -9
+    },
+    {
+      "Date": "2023-04-22T23:00:00Z",
+      "Bz": -3.6,
+      "Densite": 4.2,
+      "Vitesse": 363.0,
+      "Pression": 1.03,
+      "Dst": -9
+    },
+    {
+      "Date": "2023-04-23T00:00:00Z",
+      "Bz": -3.1,
+      "Densite": 4.4,
+      "Vitesse": 347.0,
+      "Pression": 0.99,
+      "Dst": -14
+    },
+    {
+      "Date": "2023-04-23T01:00:00Z",
+      "Bz": -3.1,
+      "Densite": 4.1,
+      "Vitesse": 341.0,
+      "Pression": 0.91,
+      "Dst": -15
+    },
+    {
+      "Date": "2023-04-23T02:00:00Z",
+      "Bz": -3.5,
+      "Densite": 4.2,
+      "Vitesse": 347.0,
+      "Pression": 0.96,
+      "Dst": -11
+    },
+    {
+      "Date": "2023-04-23T03:00:00Z",
+      "Bz": -1.9,
+      "Densite": 4.1,
+      "Vitesse": 349.0,
+      "Pression": 0.95,
+      "Dst": -11
+    },
+    {
+      "Date": "2023-04-23T04:00:00Z",
+      "Bz": -1.5,
+      "Densite": 4.3,
+      "Vitesse": 363.0,
+      "Pression": 1.05,
+      "Dst": -11
+    },
+    {
+      "Date": "2023-04-23T05:00:00Z",
+      "Bz": -2.8,
+      "Densite": 4.3,
+      "Vitesse": 356.0,
+      "Pression": 1.03,
+      "Dst": -12
+    },
+    {
+      "Date": "2023-04-23T06:00:00Z",
+      "Bz": -1.3,
+      "Densite": 4.0,
+      "Vitesse": 349.0,
+      "Pression": 0.91,
+      "Dst": -14
+    },
+    {
+      "Date": "2023-04-23T07:00:00Z",
+      "Bz": -1.9,
+      "Densite": 5.0,
+      "Vitesse": 353.0,
+      "Pression": 1.15,
+      "Dst": -10
+    },
+    {
+      "Date": "2023-04-23T08:00:00Z",
+      "Bz": -4.2,
+      "Densite": 7.5,
+      "Vitesse": 356.0,
+      "Pression": 1.68,
+      "Dst": -8
+    },
+    {
+      "Date": "2023-04-23T09:00:00Z",
+      "Bz": -7.6,
+      "Densite": 9.0,
+      "Vitesse": 362.0,
+      "Pression": 2.09,
+      "Dst": -13
+    },
+    {
+      "Date": "2023-04-23T10:00:00Z",
+      "Bz": -8.0,
+      "Densite": 8.3,
+      "Vitesse": 366.0,
+      "Pression": 2.08,
+      "Dst": -27
+    },
+    {
+      "Date": "2023-04-23T11:00:00Z",
+      "Bz": -7.5,
+      "Densite": 8.0,
+      "Vitesse": 367.0,
+      "Pression": 2.14,
+      "Dst": -30
+    },
+    {
+      "Date": "2023-04-23T12:00:00Z",
+      "Bz": -2.9,
+      "Densite": 7.5,
+      "Vitesse": 363.0,
+      "Pression": 1.81,
+      "Dst": -35
+    },
+    {
+      "Date": "2023-04-23T13:00:00Z",
+      "Bz": -11.1,
+      "Densite": 6.2,
+      "Vitesse": 362.0,
+      "Pression": 1.59,
+      "Dst": -33
+    },
+    {
+      "Date": "2023-04-23T14:00:00Z",
+      "Bz": -8.6,
+      "Densite": 6.7,
+      "Vitesse": 360.0,
+      "Pression": 1.62,
+      "Dst": -38
+    },
+    {
+      "Date": "2023-04-23T15:00:00Z",
+      "Bz": -9.8,
+      "Densite": 4.5,
+      "Vitesse": 361.0,
+      "Pression": 1.09,
+      "Dst": -49
+    },
+    {
+      "Date": "2023-04-23T16:00:00Z",
+      "Bz": -9.1,
+      "Densite": 4.8,
+      "Vitesse": 359.0,
+      "Pression": 1.15,
+      "Dst": -56
+    },
+    {
+      "Date": "2023-04-23T17:00:00Z",
+      "Bz": -8.0,
+      "Densite": 7.7,
+      "Vitesse": 380.0,
+      "Pression": 2.1,
+      "Dst": -61
+    },
+    {
+      "Date": "2023-04-23T18:00:00Z",
+      "Bz": -17.8,
+      "Densite": 14.8,
+      "Vitesse": 494.0,
+      "Pression": 6.85,
+      "Dst": -81
+    },
+    {
+      "Date": "2023-04-23T19:00:00Z",
+      "Bz": -21.0,
+      "Densite": 18.9,
+      "Vitesse": 544.0,
+      "Pression": 10.54,
+      "Dst": -109
+    },
+    {
+      "Date": "2023-04-23T20:00:00Z",
+      "Bz": -15.7,
+      "Densite": 17.4,
+      "Vitesse": 598.0,
+      "Pression": 11.72,
+      "Dst": -129
+    },
+    {
+      "Date": "2023-04-23T21:00:00Z",
+      "Bz": 11.7,
+      "Densite": 10.2,
+      "Vitesse": 711.0,
+      "Pression": 10.44,
+      "Dst": -165
+    },
+    {
+      "Date": "2023-04-23T22:00:00Z",
+      "Bz": 12.1,
+      "Densite": 9.5,
+      "Vitesse": 657.0,
+      "Pression": 8.71,
+      "Dst": -149
+    },
+    {
+      "Date": "2023-04-23T23:00:00Z",
+      "Bz": -1.2,
+      "Densite": 14.1,
+      "Vitesse": 643.0,
+      "Pression": 11.33,
+      "Dst": -140
+    },
+    {
+      "Date": "2023-04-24T00:00:00Z",
+      "Bz": 3.0,
+      "Densite": 12.5,
+      "Vitesse": 632.0,
+      "Pression": 10.07,
+      "Dst": -147
+    },
+    {
+      "Date": "2023-04-24T01:00:00Z",
+      "Bz": -8.2,
+      "Densite": 9.6,
+      "Vitesse": 641.0,
+      "Pression": 8.88,
+      "Dst": -146
+    },
+    {
+      "Date": "2023-04-24T02:00:00Z",
+      "Bz": -32.4,
+      "Densite": 2.7,
+      "Vitesse": 584.0,
+      "Pression": 2.18,
+      "Dst": -179
+    },
+    {
+      "Date": "2023-04-24T03:00:00Z",
+      "Bz": -30.9,
+      "Densite": 3.6,
+      "Vitesse": 565.0,
+      "Pression": 2.48,
+      "Dst": -199
+    },
+    {
+      "Date": "2023-04-24T04:00:00Z",
+      "Bz": -28.0,
+      "Densite": 4.3,
+      "Vitesse": 572.0,
+      "Pression": 3.12,
+      "Dst": -209
+    },
+    {
+      "Date": "2023-04-24T05:00:00Z",
+      "Bz": -26.6,
+      "Densite": 2.8,
+      "Vitesse": 559.0,
+      "Pression": 1.89,
+      "Dst": -213
+    },
+    {
+      "Date": "2023-04-24T06:00:00Z",
+      "Bz": -19.2,
+      "Densite": 4.1,
+      "Vitesse": 535.0,
+      "Pression": 2.39,
+      "Dst": -208
+    },
+    {
+      "Date": "2023-04-24T07:00:00Z",
+      "Bz": -15.8,
+      "Densite": 2.2,
+      "Vitesse": 524.0,
+      "Pression": 1.28,
+      "Dst": -180
+    },
+    {
+      "Date": "2023-04-24T08:00:00Z",
+      "Bz": -17.7,
+      "Densite": 1.6,
+      "Vitesse": 546.0,
+      "Pression": 1.02,
+      "Dst": -161
+    },
+    {
+      "Date": "2023-04-24T09:00:00Z",
+      "Bz": -14.1,
+      "Densite": 1.9,
+      "Vitesse": 520.0,
+      "Pression": 1.11,
+      "Dst": -157
+    },
+    {
+      "Date": "2023-04-24T10:00:00Z",
+      "Bz": -6.0,
+      "Densite": 1.8,
+      "Vitesse": 532.0,
+      "Pression": 1.08,
+      "Dst": -148
+    },
+    {
+      "Date": "2023-04-24T11:00:00Z",
+      "Bz": -1.0,
+      "Densite": 1.6,
+      "Vitesse": 543.0,
+      "Pression": 1.03,
+      "Dst": -125
+    },
+    {
+      "Date": "2023-04-24T12:00:00Z",
+      "Bz": 1.7,
+      "Densite": 1.0,
+      "Vitesse": 543.0,
+      "Pression": 0.62,
+      "Dst": -118
+    },
+    {
+      "Date": "2023-04-24T13:00:00Z",
+      "Bz": 7.5,
+      "Densite": 0.4,
+      "Vitesse": 547.0,
+      "Pression": 0.24,
+      "Dst": -118
+    },
+    {
+      "Date": "2023-04-24T14:00:00Z",
+      "Bz": 9.4,
+      "Densite": 0.8,
+      "Vitesse": 511.0,
+      "Pression": 0.44,
+      "Dst": -112
+    },
+    {
+      "Date": "2023-04-24T15:00:00Z",
+      "Bz": 7.8,
+      "Densite": 1.8,
+      "Vitesse": 517.0,
+      "Pression": 1.02,
+      "Dst": -99
+    },
+    {
+      "Date": "2023-04-24T16:00:00Z",
+      "Bz": 22.5,
+      "Densite": 1.1,
+      "Vitesse": 529.0,
+      "Pression": 0.62,
+      "Dst": -96
+    },
+    {
+      "Date": "2023-04-24T17:00:00Z",
+      "Bz": 20.8,
+      "Densite": 1.3,
+      "Vitesse": 521.0,
+      "Pression": 0.7,
+      "Dst": -89
+    },
+    {
+      "Date": "2023-04-24T18:00:00Z",
+      "Bz": 19.7,
+      "Densite": 0.9,
+      "Vitesse": 515.0,
+      "Pression": 0.5,
+      "Dst": -84
+    },
+    {
+      "Date": "2023-04-24T19:00:00Z",
+      "Bz": 17.7,
+      "Densite": 2.4,
+      "Vitesse": 499.0,
+      "Pression": 1.27,
+      "Dst": -73
+    },
+    {
+      "Date": "2023-04-24T20:00:00Z",
+      "Bz": 14.7,
+      "Densite": 1.6,
+      "Vitesse": 512.0,
+      "Pression": 0.87,
+      "Dst": -74
+    },
+    {
+      "Date": "2023-04-24T21:00:00Z",
+      "Bz": 13.2,
+      "Densite": 2.0,
+      "Vitesse": 497.0,
+      "Pression": 1.07,
+      "Dst": -71
+    },
+    {
+      "Date": "2023-04-24T22:00:00Z",
+      "Bz": 10.5,
+      "Densite": 4.5,
+      "Vitesse": 518.0,
+      "Pression": 2.71,
+      "Dst": -59
+    },
+    {
+      "Date": "2023-04-24T23:00:00Z",
+      "Bz": 10.2,
+      "Densite": 2.6,
+      "Vitesse": 506.0,
+      "Pression": 1.5,
+      "Dst": -56
+    },
+    {
+      "Date": "2023-04-25T00:00:00Z",
+      "Bz": 9.7,
+      "Densite": 1.6,
+      "Vitesse": 494.0,
+      "Pression": 0.79,
+      "Dst": -57
+    },
+    {
+      "Date": "2023-04-25T01:00:00Z",
+      "Bz": 4.7,
+      "Densite": 1.4,
+      "Vitesse": 489.0,
+      "Pression": 0.77,
+      "Dst": -56
+    },
+    {
+      "Date": "2023-04-25T02:00:00Z",
+      "Bz": 4.8,
+      "Densite": 0.5,
+      "Vitesse": 512.0,
+      "Pression": 0.31,
+      "Dst": -56
+    },
+    {
+      "Date": "2023-04-25T03:00:00Z",
+      "Bz": 5.1,
+      "Densite": 0.4,
+      "Vitesse": 520.0,
+      "Pression": 0.24,
+      "Dst": -57
+    },
+    {
+      "Date": "2023-04-25T04:00:00Z",
+      "Bz": 4.2,
+      "Densite": 0.4,
+      "Vitesse": 524.0,
+      "Pression": 0.25,
+      "Dst": -61
+    },
+    {
+      "Date": "2023-04-25T05:00:00Z",
+      "Bz": 4.4,
+      "Densite": 0.4,
+      "Vitesse": 538.0,
+      "Pression": 0.26,
+      "Dst": -63
+    },
+    {
+      "Date": "2023-04-25T06:00:00Z",
+      "Bz": 2.9,
+      "Densite": 0.5,
+      "Vitesse": 536.0,
+      "Pression": 0.33,
+      "Dst": -61
+    },
+    {
+      "Date": "2023-04-25T07:00:00Z",
+      "Bz": -0.5,
+      "Densite": 0.6,
+      "Vitesse": 538.0,
+      "Pression": 0.36,
+      "Dst": -58
+    },
+    {
+      "Date": "2023-04-25T08:00:00Z",
+      "Bz": 2.4,
+      "Densite": 1.1,
+      "Vitesse": 530.0,
+      "Pression": 0.64,
+      "Dst": -56
+    },
+    {
+      "Date": "2023-04-25T09:00:00Z",
+      "Bz": 3.0,
+      "Densite": 1.1,
+      "Vitesse": 524.0,
+      "Pression": 0.63,
+      "Dst": -52
+    },
+    {
+      "Date": "2023-04-25T10:00:00Z",
+      "Bz": 2.3,
+      "Densite": 1.5,
+      "Vitesse": 529.0,
+      "Pression": 0.93,
+      "Dst": -47
+    },
+    {
+      "Date": "2023-04-25T11:00:00Z",
+      "Bz": 1.8,
+      "Densite": 1.4,
+      "Vitesse": 537.0,
+      "Pression": 0.88,
+      "Dst": -43
+    },
+    {
+      "Date": "2023-04-25T12:00:00Z",
+      "Bz": -1.4,
+      "Densite": 1.6,
+      "Vitesse": 526.0,
+      "Pression": 1.02,
+      "Dst": -42
+    },
+    {
+      "Date": "2023-04-25T13:00:00Z",
+      "Bz": -2.6,
+      "Densite": 1.6,
+      "Vitesse": 497.0,
+      "Pression": 0.97,
+      "Dst": -43
+    },
+    {
+      "Date": "2023-04-25T14:00:00Z",
+      "Bz": -1.9,
+      "Densite": 1.3,
+      "Vitesse": 502.0,
+      "Pression": 0.86,
+      "Dst": -45
+    },
+    {
+      "Date": "2023-04-25T15:00:00Z",
+      "Bz": -1.7,
+      "Densite": 1.5,
+      "Vitesse": 506.0,
+      "Pression": 0.97,
+      "Dst": -49
+    },
+    {
+      "Date": "2023-04-25T16:00:00Z",
+      "Bz": -0.5,
+      "Densite": 2.9,
+      "Vitesse": 519.0,
+      "Pression": 1.6,
+      "Dst": -46
+    },
+    {
+      "Date": "2023-04-25T17:00:00Z",
+      "Bz": -1.3,
+      "Densite": 4.3,
+      "Vitesse": 523.0,
+      "Pression": 2.25,
+      "Dst": -41
+    },
+    {
+      "Date": "2023-04-25T18:00:00Z",
+      "Bz": -2.9,
+      "Densite": 4.9,
+      "Vitesse": 528.0,
+      "Pression": 2.56,
+      "Dst": -40
+    },
+    {
+      "Date": "2023-04-25T19:00:00Z",
+      "Bz": -2.7,
+      "Densite": 7.2,
+      "Vitesse": 545.0,
+      "Pression": 4.03,
+      "Dst": -35
+    },
+    {
+      "Date": "2023-04-25T20:00:00Z",
+      "Bz": -1.7,
+      "Densite": 7.8,
+      "Vitesse": 536.0,
+      "Pression": 4.25,
+      "Dst": -35
+    },
+    {
+      "Date": "2023-04-25T21:00:00Z",
+      "Bz": -1.0,
+      "Densite": 2.8,
+      "Vitesse": 517.0,
+      "Pression": 1.37,
+      "Dst": -43
+    },
+    {
+      "Date": "2023-04-25T22:00:00Z",
+      "Bz": -1.9,
+      "Densite": 1.7,
+      "Vitesse": 512.0,
+      "Pression": 0.83,
+      "Dst": -44
+    },
+    {
+      "Date": "2023-04-25T23:00:00Z",
+      "Bz": -2.2,
+      "Densite": 2.2,
+      "Vitesse": 519.0,
+      "Pression": 1.13,
+      "Dst": -42
+    },
+    {
+      "Date": "2023-04-26T00:00:00Z",
+      "Bz": -1.8,
+      "Densite": 2.4,
+      "Vitesse": 519.0,
+      "Pression": 1.27,
+      "Dst": -43
+    },
+    {
+      "Date": "2023-04-26T01:00:00Z",
+      "Bz": -2.5,
+      "Densite": 2.5,
+      "Vitesse": 515.0,
+      "Pression": 1.31,
+      "Dst": -41
+    },
+    {
+      "Date": "2023-04-26T02:00:00Z",
+      "Bz": -2.1,
+      "Densite": 2.9,
+      "Vitesse": 524.0,
+      "Pression": 1.57,
+      "Dst": -38
+    },
+    {
+      "Date": "2023-04-26T03:00:00Z",
+      "Bz": -0.8,
+      "Densite": 3.0,
+      "Vitesse": 527.0,
+      "Pression": 1.61,
+      "Dst": -44
+    },
+    {
+      "Date": "2023-04-26T04:00:00Z",
+      "Bz": -1.4,
+      "Densite": 3.0,
+      "Vitesse": 520.0,
+      "Pression": 1.53,
+      "Dst": -45
+    },
+    {
+      "Date": "2023-04-26T05:00:00Z",
+      "Bz": -0.9,
+      "Densite": 3.3,
+      "Vitesse": 526.0,
+      "Pression": 1.76,
+      "Dst": -45
+    },
+    {
+      "Date": "2023-04-26T06:00:00Z",
+      "Bz": -1.5,
+      "Densite": 3.3,
+      "Vitesse": 524.0,
+      "Pression": 1.75,
+      "Dst": -44
+    },
+    {
+      "Date": "2023-04-26T07:00:00Z",
+      "Bz": 0.2,
+      "Densite": 3.0,
+      "Vitesse": 505.0,
+      "Pression": 1.47,
+      "Dst": -42
+    },
+    {
+      "Date": "2023-04-26T08:00:00Z",
+      "Bz": -1.5,
+      "Densite": 3.1,
+      "Vitesse": 497.0,
+      "Pression": 1.51,
+      "Dst": -39
+    },
+    {
+      "Date": "2023-04-26T09:00:00Z",
+      "Bz": -0.8,
+      "Densite": 3.5,
+      "Vitesse": 503.0,
+      "Pression": 1.75,
+      "Dst": -35
+    },
+    {
+      "Date": "2023-04-26T10:00:00Z",
+      "Bz": -0.3,
+      "Densite": 4.0,
+      "Vitesse": 515.0,
+      "Pression": 2.08,
+      "Dst": -36
+    },
+    {
+      "Date": "2023-04-26T11:00:00Z",
+      "Bz": -2.4,
+      "Densite": 4.2,
+      "Vitesse": 519.0,
+      "Pression": 2.22,
+      "Dst": -31
+    },
+    {
+      "Date": "2023-04-26T12:00:00Z",
+      "Bz": -1.9,
+      "Densite": 4.6,
+      "Vitesse": 519.0,
+      "Pression": 2.45,
+      "Dst": -24
+    },
+    {
+      "Date": "2023-04-26T13:00:00Z",
+      "Bz": 0.8,
+      "Densite": 4.7,
+      "Vitesse": 524.0,
+      "Pression": 2.54,
+      "Dst": -28
+    },
+    {
+      "Date": "2023-04-26T14:00:00Z",
+      "Bz": -0.2,
+      "Densite": 4.5,
+      "Vitesse": 513.0,
+      "Pression": 2.38,
+      "Dst": -31
+    },
+    {
+      "Date": "2023-04-26T15:00:00Z",
+      "Bz": -0.9,
+      "Densite": 4.2,
+      "Vitesse": 512.0,
+      "Pression": 2.24,
+      "Dst": -32
+    },
+    {
+      "Date": "2023-04-26T16:00:00Z",
+      "Bz": -2.2,
+      "Densite": 4.1,
+      "Vitesse": 519.0,
+      "Pression": 2.15,
+      "Dst": -33
+    },
+    {
+      "Date": "2023-04-26T17:00:00Z",
+      "Bz": -2.0,
+      "Densite": 4.1,
+      "Vitesse": 513.0,
+      "Pression": 2.11,
+      "Dst": -36
+    },
+    {
+      "Date": "2023-04-26T18:00:00Z",
+      "Bz": -2.1,
+      "Densite": 5.6,
+      "Vitesse": 547.0,
+      "Pression": 3.25,
+      "Dst": -32
+    },
+    {
+      "Date": "2023-04-26T19:00:00Z",
+      "Bz": 1.2,
+      "Densite": 4.6,
+      "Vitesse": 587.0,
+      "Pression": 3.0,
+      "Dst": -35
+    },
+    {
+      "Date": "2023-04-26T20:00:00Z",
+      "Bz": 0.3,
+      "Densite": 3.5,
+      "Vitesse": 627.0,
+      "Pression": 2.66,
+      "Dst": -35
+    },
+    {
+      "Date": "2023-04-26T21:00:00Z",
+      "Bz": 2.1,
+      "Densite": 3.2,
+      "Vitesse": 642.0,
+      "Pression": 2.58,
+      "Dst": -31
+    },
+    {
+      "Date": "2023-04-26T22:00:00Z",
+      "Bz": 1.1,
+      "Densite": 3.3,
+      "Vitesse": 650.0,
+      "Pression": 2.65,
+      "Dst": -28
+    },
+    {
+      "Date": "2023-04-26T23:00:00Z",
+      "Bz": 1.0,
+      "Densite": 3.5,
+      "Vitesse": 659.0,
+      "Pression": 2.82,
+      "Dst": -25
+    },
+    {
+      "Date": "2023-04-27T00:00:00Z",
+      "Bz": 1.7,
+      "Densite": 3.4,
+      "Vitesse": 658.0,
+      "Pression": 2.74,
+      "Dst": -21
+    },
+    {
+      "Date": "2023-04-27T01:00:00Z",
+      "Bz": -1.0,
+      "Densite": 3.2,
+      "Vitesse": 655.0,
+      "Pression": 2.53,
+      "Dst": -19
+    },
+    {
+      "Date": "2023-04-27T02:00:00Z",
+      "Bz": -3.9,
+      "Densite": 3.0,
+      "Vitesse": 648.0,
+      "Pression": 2.34,
+      "Dst": -22
+    },
+    {
+      "Date": "2023-04-27T03:00:00Z",
+      "Bz": -3.3,
+      "Densite": 2.8,
+      "Vitesse": 633.0,
+      "Pression": 2.1,
+      "Dst": -28
+    },
+    {
+      "Date": "2023-04-27T04:00:00Z",
+      "Bz": -2.7,
+      "Densite": 2.9,
+      "Vitesse": 621.0,
+      "Pression": 2.08,
+      "Dst": -41
+    },
+    {
+      "Date": "2023-04-27T05:00:00Z",
+      "Bz": -0.8,
+      "Densite": 2.8,
+      "Vitesse": 624.0,
+      "Pression": 2.05,
+      "Dst": -45
+    },
+    {
+      "Date": "2023-04-27T06:00:00Z",
+      "Bz": -3.0,
+      "Densite": 2.7,
+      "Vitesse": 620.0,
+      "Pression": 1.94,
+      "Dst": -42
+    },
+    {
+      "Date": "2023-04-27T07:00:00Z",
+      "Bz": -1.4,
+      "Densite": 2.7,
+      "Vitesse": 616.0,
+      "Pression": 1.9,
+      "Dst": -49
+    },
+    {
+      "Date": "2023-04-27T08:00:00Z",
+      "Bz": -1.2,
+      "Densite": 2.4,
+      "Vitesse": 597.0,
+      "Pression": 1.6,
+      "Dst": -51
+    },
+    {
+      "Date": "2023-04-27T09:00:00Z",
+      "Bz": -2.1,
+      "Densite": 2.6,
+      "Vitesse": 610.0,
+      "Pression": 1.85,
+      "Dst": -45
+    },
+    {
+      "Date": "2023-04-27T10:00:00Z",
+      "Bz": 2.5,
+      "Densite": 2.7,
+      "Vitesse": 628.0,
+      "Pression": 2.06,
+      "Dst": -49
+    },
+    {
+      "Date": "2023-04-27T11:00:00Z",
+      "Bz": 0.2,
+      "Densite": 2.8,
+      "Vitesse": 624.0,
+      "Pression": 2.1,
+      "Dst": -35
+    },
+    {
+      "Date": "2023-04-27T12:00:00Z",
+      "Bz": -0.4,
+      "Densite": 2.9,
+      "Vitesse": 606.0,
+      "Pression": 2.02,
+      "Dst": -31
+    },
+    {
+      "Date": "2023-04-27T13:00:00Z",
+      "Bz": -1.8,
+      "Densite": 2.9,
+      "Vitesse": 609.0,
+      "Pression": 2.02,
+      "Dst": -33
+    },
+    {
+      "Date": "2023-04-27T14:00:00Z",
+      "Bz": -1.0,
+      "Densite": 2.8,
+      "Vitesse": 604.0,
+      "Pression": 1.94,
+      "Dst": -41
+    },
+    {
+      "Date": "2023-04-27T15:00:00Z",
+      "Bz": -1.8,
+      "Densite": 2.6,
+      "Vitesse": 606.0,
+      "Pression": 1.81,
+      "Dst": -43
+    },
+    {
+      "Date": "2023-04-27T16:00:00Z",
+      "Bz": -2.4,
+      "Densite": 3.0,
+      "Vitesse": 597.0,
+      "Pression": 1.98,
+      "Dst": -43
+    }
+  ]
+}

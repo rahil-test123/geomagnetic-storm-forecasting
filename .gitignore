@@ -15,3 +15,5 @@ desktop.ini
 *.npy
 *.pkl
 *.pth
+!artifacts/*.pth
+outputs/
